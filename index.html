@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#17283f">
+    <meta name="description" content="Dev-sentials — Everything you need. All in one place.">
+
+    <title>Dev-sentials — Your Digital Toolbox</title>
+
+    <link rel="icon" type="image/webp" href="assets/logo.webp">
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <div class="app-shell">
+
+        <aside class="sidebar" id="sidebar">
+            <a href="#" class="brand" data-page="dashboard">
+                <img src="assets/logo.webp" alt="Dev-sentials logo">
+                <span>Dev-sentials</span>
+            </a>
+
+            <div class="sidebar-label">MENU</div>
+
+            <nav class="sidebar-nav">
+                <button class="nav-link active" data-page="dashboard">
+                    <i data-lucide="layout-dashboard"></i>
+                    <span>Dashboard</span>
+                </button>
+
+                <button class="nav-link" data-page="tools">
+                    <i data-lucide="wrench"></i>
+                    <span>Tools</span>
+                </button>
+
+                <button class="nav-link" data-page="workspace">
+                    <i data-lucide="briefcase-business"></i>
+                    <span>Workspace</span>
+                </button>
+
+                <button class="nav-link" data-page="learning">
+                    <i data-lucide="graduation-cap"></i>
+                    <span>Learning</span>
+                </button>
+
+                <button class="nav-link" data-page="discover">
+                    <i data-lucide="compass"></i>
+                    <span>Discover</span>
+                </button>
+
+                <button class="nav-link" data-page="favorites">
+                    <i data-lucide="heart"></i>
+                    <span>Favorites</span>
+                </button>
+            </nav>
+
+            <div class="sidebar-label sidebar-bottom-label">PREFERENCES</div>
+
+            <nav class="sidebar-nav">
+                <button class="nav-link" data-page="settings">
+                    <i data-lucide="settings"></i>
+                    <span>Settings</span>
+                </button>
+            </nav>
+
+            <div class="sidebar-footer">
+                <div class="sidebar-footer-mark">D</div>
+                <div>
+                    <strong>Dev-sentials</strong>
+                    <small>Version 1.0</small>
+                </div>
+            </div>
+        </aside>
+
+        <div class="sidebar-overlay" id="sidebarOverlay"></div>
+
+        <main class="main-area">
+
+            <header class="topbar">
+                <button class="menu-toggle" id="menuToggle" aria-label="Open menu">
+                    <i data-lucide="menu"></i>
+                </button>
+
+                <div class="topbar-heading">
+                    <span class="topbar-eyebrow">YOUR DIGITAL TOOLBOX</span>
+                    <h2 id="pageTitle">Dashboard</h2>
+                </div>
+
+                <button class="topbar-home" data-page="dashboard" aria-label="Go to dashboard">
+                    <i data-lucide="house"></i>
+                </button>
+            </header>
+
+            <div class="page-content" id="pageContent">
+
+                <section class="hero-section">
+                    <div class="hero-copy">
+                        <span class="section-label">WELCOME TO DEV-SENTIALS</span>
+                        <h1>Everything you need.<br><span>All in one place.</span></h1>
+                        <p>
+                            Your digital toolbox for creating, learning,
+                            organizing, and getting things done.
+                        </p>
+
+                        <button class="primary-button" data-page="tools">
+                            Explore your tools
+                            <i data-lucide="arrow-right"></i>
+                        </button>
+                    </div>
+
+                    <div class="hero-decoration">
+                        <div class="hero-logo-wrap">
+                            <img src="assets/logo.webp" alt="">
+                        </div>
+                        <div class="hero-decoration-dot dot-one"></div>
+                        <div class="hero-decoration-dot dot-two"></div>
+                    </div>
+                </section>
+
+                <section class="content-section">
+                    <div class="section-heading">
+                        <div>
+                            <span class="section-label">GET STARTED</span>
+                            <h2>Quick access</h2>
+                        </div>
+                        <button class="text-button" data-page="tools">
+                            View all tools <i data-lucide="arrow-up-right"></i>
+                        </button>
+                    </div>
+
+                    <div class="app-tools-grid" id="quickTools"></div>
+                </section>
+
+                <section class="dashboard-panels">
+                    <button class="dashboard-panel learning-panel" data-page="learning">
+                        <span class="panel-icon"><i data-lucide="graduation-cap"></i></span>
+                        <span class="section-label">KEEP GROWING</span>
+                        <strong>Learn something new.</strong>
+                        <span>Explore programming languages and learning resources.</span>
+                        <span class="panel-link">Explore Learning <i data-lucide="arrow-right"></i></span>
+                    </button>
+
+                    <button class="dashboard-panel discover-panel" data-page="discover">
+                        <span class="panel-icon"><i data-lucide="compass"></i></span>
+                        <span class="section-label">FIND YOUR NEXT FAVORITE</span>
+                        <strong>Discover more.</strong>
+                        <span>Find useful websites, creative platforms, and tools.</span>
+                        <span class="panel-link">Explore Discover <i data-lucide="arrow-right"></i></span>
+                    </button>
+                </section>
+
+                <footer class="app-footer">
+                    <span>© 2026 Dev-sentials</span>
+                    <span>Everything you need. All in one place.</span>
+                </footer>
+
+            </div>
+        </main>
+    </div>
+
+    <div class="app-toast" id="appToast" role="status" aria-live="polite"></div>
+
+</body>
+</html>
